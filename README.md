@@ -26,7 +26,9 @@ npm run build
 - Área visual da assistente BEAUTIQ, sem conexão com modelo de IA ou backend.
 - Quatro identidades visuais selecionáveis: Elegante, Delicado, Moderno e Sofisticado.
 - Preferência de tema persistida localmente no navegador.
-- Boas-vindas e fluxo visual de onboarding com campos demonstrativos.
+- Tela de boas-vindas acessível pela navegação e onboarding em quatro etapas: negócio, funcionamento/serviços/logotipo, identidade visual e revisão.
+- Prévia local do nome do logotipo selecionado; nenhum arquivo é enviado ou armazenado nesta etapa.
+- Datas de interface atualizadas dinamicamente conforme o calendário local.
 - Configurações visuais para identidade do estabelecimento.
 
 ## Limites intencionais
