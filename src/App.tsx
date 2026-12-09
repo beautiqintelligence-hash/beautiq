@@ -90,6 +90,7 @@ function App() {
         })}</div>)}
       </nav>
       <div className="sidebar-bottom">
+        <button className={\`nav-item \${page === 'Boas-vindas' ? 'active' : ''}\`} onClick={() => navigate('Boas-vindas')}><Sparkles size={18}/><span>Primeiros passos</span></button>
         <button className={`nav-item ${page === 'Assistente BEAUTIQ' ? 'active assistant-nav' : 'assistant-nav'}`} onClick={() => navigate('Assistente BEAUTIQ')}><span className="mini-spark"><Sparkles size={16}/></span><span>Assistente BEAUTIQ</span><span className="online-dot"/></button>
         <button className={`nav-item ${page === 'Configurações' ? 'active' : ''}`} onClick={() => navigate('Configurações')}><Settings size={18}/><span>Configurações</span></button>
         <button className={`nav-item ${page === 'Minha assinatura' ? 'active' : ''}`} onClick={() => navigate('Minha assinatura')}><Crown size={18}/><span>Minha assinatura</span></button>
