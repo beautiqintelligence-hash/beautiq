@@ -14,3 +14,33 @@
 @media(max-width:950px){.sidebar{transform:translateX(-100%);width:260px}.sidebar.sidebar-open{transform:translateX(0)}.mobile-scrim{display:block;position:fixed;inset:0;background:#0007;border:0;z-index:25}.main-area{margin-left:0}.mobile-menu,.mobile-close{display:inline-grid}.topbar-left{display:flex;align-items:center;gap:8px}.topbar{height:61px}.metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-columns{grid-template-columns:1fr}.lower-columns{grid-template-columns:1fr 1fr}.assistant-layout{grid-template-columns:190px minmax(0,1fr)}.welcome-screen{gap:25px}.welcome-art{height:390px}.app-footer{padding:14px 25px}}
 @media(max-width:650px){.topbar{padding:0 14px}.topbar-actions{gap:7px}.today-label{display:none}.page-content{padding:23px 15px}.welcome-row{display:block}.welcome-row h1,.assistant-heading h1,.generic-page h1{font-size:24px}.welcome-actions{margin-top:16px}.welcome-actions .secondary-button,.welcome-actions .primary-button{flex:1;padding:0 8px;font-size:9px}.metrics-grid{gap:9px}.metric-card{padding:12px}.metric-label{white-space:normal;line-height:1.3}.metric-value{font-size:18px;margin:11px 0 6px}.metric-bottom{font-size:8px;gap:4px;white-space:normal;flex-wrap:wrap}.result-banner{padding:12px;gap:9px}.result-copy>strong{font-size:17px}.result-copy small{max-width:220px;line-height:1.4}.result-trend{display:none}.panel{padding:15px}.dashboard-columns,.lower-columns{grid-template-columns:1fr}.chart-wrap{height:170px}.beautiq-promo{align-items:flex-start;flex-wrap:wrap}.beautiq-promo>div:nth-child(2){min-width:calc(100% - 60px)}.promo-button{margin-left:51px}.app-footer{padding:13px 15px;gap:8px;flex-direction:column;font-size:8px}.app-footer span:last-child{line-height:1.4}.breadcrumb{font-size:10px}.assistant-heading{display:block}.assistant-status{display:inline-flex;margin-top:13px}.assistant-layout{grid-template-columns:1fr;min-height:0}.conversation-sidebar{display:none}.chat-panel{min-height:590px}.chat-body{padding:18px 13px}.chat-compose{padding:11px}.message-bubble{max-width:88%;font-size:10px}.suggestion-area{margin-left:0}.suggestion-chips{gap:6px}.suggestion-chips button{font-size:8px}.module-title-row{align-items:flex-start;gap:12px}.module-title-row>.primary-button{font-size:9px;padding:0 9px;white-space:nowrap}.module-placeholder{padding:22px 17px}.module-list-row{gap:9px}.module-list-row strong{font-size:10px}.business-fields{padding-left:0;gap:14px}.settings-title{align-items:flex-start}.settings-title .secondary-button{font-size:9px;padding:0 8px}.settings-panel .theme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.theme-preview{height:83px}.theme-modal{padding:19px}.modal-heading h2{font-size:18px}.modal-actions{align-items:flex-end;gap:12px}.modal-actions>span{max-width:150px;line-height:1.5}.onboarding-modal{padding:18px}.onboarding-content h2{font-size:21px}.onboarding-content .theme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.onboarding-content .theme-preview{height:78px}.form-two{grid-template-columns:1fr;gap:0}.welcome-screen{grid-template-columns:1fr;gap:22px}.welcome-art{height:260px;order:2}.welcome-ring{width:230px;height:230px}.ring-two{width:180px;height:180px}.welcome-center{width:115px;height:115px}.welcome-center svg{width:25px}.welcome-copy{padding:5px 0;order:1}.welcome-copy h1{font-size:31px}.welcome-copy>p{font-size:11px}.welcome-points{margin:18px 0}.welcome-copy>small{margin-top:13px}.welcome-logo{top:17px;left:17px}.generic-page .theme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Onboarding: campos adicionais de funcionamento e identidade */
+.onboarding-content textarea {
+  width: 100%;
+  min-height: 84px;
+  resize: vertical;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--surface-2);
+  padding: 10px 11px;
+  outline: 0;
+  color: var(--text);
+  font: 400 11px/1.55 'DM Sans', sans-serif;
+}
+.onboarding-content textarea:focus,
+.onboarding-content input[type="file"]:focus {
+  border-color: var(--accent);
+}
+.onboarding-content input[type="file"] {
+  height: auto;
+  min-height: 40px;
+  padding: 8px;
+  font-size: 10px;
+}
+.logo-file-note {
+  margin: -5px 0 12px !important;
+  color: var(--muted);
+  font-size: 10px !important;
+  overflow-wrap: anywhere;
+}
